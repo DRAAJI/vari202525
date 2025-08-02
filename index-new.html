@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="متجر VARITEKS-ALG للمواد شبه الطبية عالية الجودة - سند للركبة، حزام الظهر الطبي، أجهزة قياس الضغط">
+    <meta name="keywords" content="مواد طبية، سند ركبة، حزام ظهر، جهاز ضغط، VARITEKS، الجزائر">
+    <meta name="author" content="VARITEKS-ALG">
+    <title>متجر VARITEKS-ALG - المواد شبه الطبية عالية الجودة</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="متجر VARITEKS-ALG - المواد شبه الطبية">
+    <meta property="og:description" content="موقعك الأول للمواد شبه الطبية عالية الجودة">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_DZ">
+</head>
+<body>
+    <!-- شريط التحميل -->
+    <div id="loading-bar" class="loading-bar">
+        <div class="loading-progress"></div>
+    </div>
+
+    <!-- التنبيه -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span id="toast-icon">✅</span>
+            <p id="toast-text"></p>
+            <button id="toast-close" class="toast-close">&times;</button>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🏥</span>
+                        <span class="logo-text">VARITEKS-ALG</span>
+                    </a>
+                    <p class="logo-subtitle">المواد شبه الطبية</p>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                        <li><a href="#products" class="nav-link">المنتجات</a></li>
+                        <li><a href="#about" class="nav-link">من نحن</a></li>
+                        <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                        <li>
+                            <a href="#cart" class="cart-link">
+                                <span class="cart-icon">🛒</span>
+                                <span class="cart-text">سلة المشتريات</span>
+                                <span id="cart-count" class="cart-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- زر القائمة للهواتف -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <!-- القسم الترحيبي -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">أهلاً بك في متجر VARITEKS-ALG!</h1>
+                        <p class="hero-subtitle">موقعك الأول للمواد شبه الطبية عالية الجودة</p>
+                        <div class="hero-features">
+                            <div class="feature-item">
+                                <span class="feature-icon">✅</span>
+                                <span>منتجات عالية الجودة</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">🚚</span>
+                                <span>توصيل سريع</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">💯</span>
+                                <span>ضمان الجودة</span>
+                            </div>
+                        </div>
+                        <div class="hero-buttons">
+                            <a href="#products" class="btn btn-primary">تصفح المنتجات</a>
+                            <a href="#contact" class="btn btn-secondary">اتصل بنا</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="hero-graphic">
+                            <div class="medical-icon">🏥</div>
+                            <div class="floating-elements">
+                                <span class="floating-element">💊</span>
+                                <span class="floating-element">🩺</span>
+                                <span class="floating-element">🏥</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المنتجات -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">منتجاتنا المميزة</h2>
+                    <p class="section-subtitle">اختر من مجموعة واسعة من المواد شبه الطبية عالية الجودة</p>
+                </div>
+                
+                <div class="products-grid">
+                    <!-- منتج 1 -->
+                    <div class="product-card" data-product="1">
+                        <div class="product-badge">الأكثر مبيعاً</div>
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="product-icon">🦵</span>
+                                <p>سند للركبة</p>
+                            </div>
+                            <div class="product-overlay">
+                                <button class="quick-view-btn" onclick="showProductDetails(1)">عرض سريع</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">سند للركبة الطبي</h3>
+                            <p class="product-description">سند طبي مرن عالي الجودة لدعم الركبة أثناء الأنشطة الرياضية واليومية. مصنوع من مواد مريحة وقابلة للتنفس.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">مرن</span>
+                                <span class="feature-tag">مريح</span>
+                                <span class="feature-tag">قابل للغسل</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="price-section">
+                                    <span class="current-price">2500 د.ج</span>
+                                    <span class="old-price">3000 د.ج</span>
+                                </div>
+                                <button class="add-to-cart-btn" onclick="addToCart(1, 'سند للركبة الطبي', 2500)">
+                                    <span class="btn-icon">🛒</span>
+                                    <span class="btn-text">أضف إلى السلة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- منتج 2 -->
+                    <div class="product-card" data-product="2">
+                        <div class="product-badge new">جديد</div>
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="product-icon">🏥</span>
+                                <p>حزام الظهر</p>
+                            </div>
+                            <div class="product-overlay">
+                                <button class="quick-view-btn" onclick="showProductDetails(2)">عرض سريع</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">حزام الظهر الطبي</h3>
+                            <p class="product-description">حزام داعم للظهر يوفر الراحة والدعم المثالي ويساعد في تخفيف آلام العمود الفقري والعضلات.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">داعم</span>
+                                <span class="feature-tag">مريح</span>
+                                <span class="feature-tag">قابل للتعديل</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="price-section">
+                                    <span class="current-price">4500 د.ج</span>
+                                </div>
+                                <button class="add-to-cart-btn" onclick="addToCart(2, 'حزام الظهر الطبي', 4500)">
+                                    <span class="btn-icon">🛒</span>
+                                    <span class="btn-text">أضف إلى السلة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- منتج 3 -->
+                    <div class="product-card" data-product="3">
+                        <div class="product-badge premium">مميز</div>
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                <span class="product-icon">📱</span>
+                                <p>جهاز قياس الضغط</p>
+                            </div>
+                            <div class="product-overlay">
+                                <button class="quick-view-btn" onclick="showProductDetails(3)">عرض سريع</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">جهاز قياس الضغط الرقمي</h3>
+                            <p class="product-description">جهاز رقمي دقيق وسهل الاستخدام لقياس ضغط الدم في المنزل مع شاشة رقمية واضحة وذاكرة للقراءات.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">رقمي</span>
+                                <span class="feature-tag">دقيق</span>
+                                <span class="feature-tag">ذاكرة</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="price-section">
+                                    <span class="current-price">8000 د.ج</span>
+                                    <span class="old-price">9500 د.ج</span>
+                                </div>
+                                <button class="add-to-cart-btn" onclick="addToCart(3, 'جهاز قياس الضغط الرقمي', 8000)">
+                                    <span class="btn-icon">🛒</span>
+                                    <span class="btn-text">أضف إلى السلة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم سلة المشتريات -->
+        <section id="cart" class="cart-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">سلة المشتريات</h2>
+                    <p class="section-subtitle">راجع منتجاتك المختارة</p>
+                </div>
+                
+                <div class="cart-container">
+                    <div id="cart-items" class="cart-items">
+                        <div class="cart-empty">
+                            <div class="empty-cart-icon">🛒</div>
+                            <h3>سلة المشتريات فارغة</h3>
+                            <p>لم تقم بإضافة أي منتجات بعد</p>
+                            <a href="#products" class="btn btn-primary">تصفح المنتجات</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم من نحن -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">من نحن</h2>
+                        <p class="about-description">
+                            متجر VARITEKS-ALG هو وجهتك الموثوقة للمواد شبه الطبية عالية الجودة في الجزائر. 
+                            نحن نلتزم بتوفير منتجات طبية آمنة وفعالة تساعد في تحسين جودة الحياة والصحة العامة.
+                        </p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <span class="feature-icon">🏆</span>
+                                <div>
+                                    <h4>جودة عالية</h4>
+                                    <p>منتجات مختارة بعناية من أفضل الماركات العالمية</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <span class="feature-icon">🚚</span>
+                                <div>
+                                    <h4>توصيل سريع</h4>
+                                    <p>خدمة توصيل سريعة وآمنة لجميع أنحاء الجزائر</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <span class="feature-icon">💬</span>
+                                <div>
+                                    <h4>دعم العملاء</h4>
+                                    <p>فريق دعم متخصص لمساعدتك في اختيار المنتج المناسب</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="about-graphic">
+                            <div class="medical-cross">+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم اتصل بنا -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">اتصل بنا</h2>
+                    <p class="section-subtitle">نحن هنا لمساعدتك</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>البريد الإلكتروني</h4>
+                                <p>draajiaddi@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4>الهاتف</h4>
+                                <p>+213 XXX XXX XXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>العنوان</h4>
+                                <p>الجزائر العاصمة، الجزائر</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕒</span>
+                            <div>
+                                <h4>ساعات العمل</h4>
+                                <p>السبت - الخميس: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- نافذة إتمام الشراء -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-backdrop" onclick="hideCheckoutModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">إتمام الشراء</h3>
+                <button class="modal-close" onclick="hideCheckoutModal()">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <form id="checkout-form" class="checkout-form">
+                    <div class="form-section">
+                        <h4 class="form-section-title">معلومات العميل</h4>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName" class="form-label">الاسم الكامل *</label>
+                                <input type="text" id="fullName" class="form-input" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phoneNumber" class="form-label">رقم الهاتف *</label>
+                                <input type="tel" id="phoneNumber" class="form-input" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" id="email" class="form-input">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="address" class="form-label">العنوان *</label>
+                                <input type="text" id="address" class="form-input" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="city" class="form-label">المدينة *</label>
+                                <input type="text" id="city" class="form-input" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes" class="form-label">ملاحظات إضافية</label>
+                            <textarea id="notes" class="form-input" rows="3" placeholder="أي ملاحظات خاصة بالطلب..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" id="submit-btn" class="btn btn-primary btn-large">
+                            <span class="btn-icon">✅</span>
+                            <span class="btn-text">تأكيد الطلب</span>
+                        </button>
+                        <button type="button" onclick="hideCheckoutModal()" class="btn btn-secondary btn-large">
+                            <span class="btn-icon">❌</span>
+                            <span class="btn-text">إلغاء</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة تفاصيل المنتج -->
+    <div id="product-modal" class="modal">
+        <div class="modal-backdrop" onclick="hideProductDetails()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="product-modal-title">تفاصيل المنتج</h3>
+                <button class="modal-close" onclick="hideProductDetails()">&times;</button>
+            </div>
+
+            <div class="modal-body" id="product-modal-body">
+                <!-- سيتم ملء المحتوى بواسطة JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏥</span>
+                        <span class="logo-text">VARITEKS-ALG</span>
+                    </div>
+                    <p class="footer-description">
+                        متجرك الموثوق للمواد شبه الطبية عالية الجودة في الجزائر
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-title">تواصل معنا</h4>
+                    <div class="footer-contact">
+                        <p>📧 draajiaddi@gmail.com</p>
+                        <p>📱 +213 XXX XXX XXX</p>
+                        <p>📍 الجزائر العاصمة</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 VARITEKS-ALG. جميع الحقوق محفوظة.</p>
+                <p>تم التطوير بـ ❤️ في الجزائر</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
